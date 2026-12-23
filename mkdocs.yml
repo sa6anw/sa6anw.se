@@ -1,0 +1,63 @@
+site_name: SA6ANW
+site_url: https://sa6anw.se/
+
+nav:
+  - Start: index.md
+  - HF: hf.md
+  - VHF/UHF DMR: vhfuhfdmr.md
+  - Portabel: portable.md
+  - Remote: remote.md
+  - Logbook: logbook.md
+  - Satellite: satellite.md
+  - AREDN: aredn.md
+  - MESHTASTIC: meshtastic.md
+  - Midsomer Murders: midsomer.md
+  - Services:
+    - Home Lab: homelab.md
+    - Caddy: caddy.md
+    - sa6anw.se: sa6anwse.md
+    - Wavelog: wavelog.md
+    - Smokeping: smokeping.md
+
+theme:
+  name: 'material'
+  font:
+    text: 'Ubuntu'
+    code: 'Ubuntu Mono'
+  logo: assets/logo.png
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: 'deep purple'
+      accent: 'amber'
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: light
+      primary: 'green'
+      accent: 'indigo'
+      toggle:
+        icon: material/weather-night
+        name: Embrace the dark side
+
+plugins:
+  - search
+  - open-in-new-tab
+  - i18n:
+      default_language: sv
+      docs_structure: folder
+      languages:
+        - locale: sv
+          name: Svenska
+          default: true
+          build: true
+        - locale: en
+          name: English
+          build: true
+
+extra_css:
+  - stylesheets/extra.css
+  - overrides/hide-titles.css
+  - overrides/hide-toc.css
+  - overrides/header__title.css

@@ -1,0 +1,15 @@
+title: SA6ANW
+nav:
+  - Start: index.md
+  - HF: hf.md
+  - VHF/UHF DMR: vhfuhfdmr.md
+  - Satellite: satellite.md
+  - Portabel: portable.md
+  - AREDN: aredn.md
+  - MESHTASTIC: meshtastic.md
+  - Midsomer Murders: midsomer.md
+  - Services:
+    - Home Lab: homelab.md
+    - Caddy: caddy.md
+    - sa6anw.se: sa6anwse.md
+    - Smokeping: smokeping.md
