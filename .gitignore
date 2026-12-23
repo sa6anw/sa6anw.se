@@ -3,3 +3,7 @@ docs/en/
 venv/
 .venv/
 __pycache__/
+
+# Originalvideor som inte publiceras
+docs/assets/*.original.webm
+docs/assets/Felix_i_Jannes_mast.webm
