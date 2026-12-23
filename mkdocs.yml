@@ -1,6 +1,10 @@
 site_name: SA6ANW
 site_url: https://sa6anw.se/
 
+# Avpublicerad tills namninsamlingen har en backend på VPS
+exclude_docs: |
+  midsomer.md
+
 nav:
   - Start: index.md
   - HF: hf.md
@@ -11,7 +15,6 @@ nav:
   - Satellite: satellite.md
   - AREDN: aredn.md
   - MESHTASTIC: meshtastic.md
-  - Midsomer Murders: midsomer.md
   - Services:
     - Home Lab: homelab.md
     - Caddy: caddy.md
